@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>贪吃蛇小游戏</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <h1>贪吃蛇</h1>
+
+      <section class="panel" aria-label="游戏信息">
+        <p>分数：<span id="score">0</span></p>
+        <p>最高分：<span id="best-score">0</span></p>
+        <p>速度：<span id="speed">1</span></p>
+      </section>
+
+      <canvas id="board" width="400" height="400" aria-label="贪吃蛇游戏画布"></canvas>
+
+      <section class="controls">
+        <button id="start-btn" type="button">开始/重开</button>
+        <button id="pause-btn" type="button">暂停</button>
+      </section>
+
+      <p id="tip">方向键/WASD 控制移动，吃到食物会加速。</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
